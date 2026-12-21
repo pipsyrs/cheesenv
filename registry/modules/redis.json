@@ -9,14 +9,47 @@
   },
   "versions": [
     {
-      "version": "8.10.3",
+      "version": "8.12.2",
       "assets": {
         "windows-x64": {
-          "url": "https://github.com/redis-windows/redis-windows/releases/download/8.10.3/Redis-8.10.3-Windows-x64-msys2.zip",
-          "sha256": "af16df340525b431e9ec8dabfd625d5e7a233f82805b5418819904ea909c447f",
+          "url": "https://github.com/redis-windows/redis-windows/releases/download/8.12.2/Redis-8.12.2-Windows-x64-msys2.zip",
+          "sha256": "885bbe7c561448d65b7330a74b173a215a9003ef6299eaf765d6e0f9f775c16a",
           "format": "zip",
           "strip": 1,
           "bin_dir": ""
+        }
+      }
+    },
+    {
+      "version": "8.10.5",
+      "assets": {
+        "linux-x64": {
+          "url": "https://github.com/pipsyrs/cheesenv/releases/download/redis-8.10.5/redis-8.10.5-linux-x64.tar.gz",
+          "sha256": "a4c32bce22e8aa25b3c3078c39a7c2e786455c94f22b6ce00323fbfcd3d8cd1e",
+          "format": "tar.gz",
+          "strip": 1,
+          "bin_dir": "bin"
+        },
+        "linux-arm64": {
+          "url": "https://github.com/pipsyrs/cheesenv/releases/download/redis-8.10.5/redis-8.10.5-linux-arm64.tar.gz",
+          "sha256": "38ea412bfbd3d2ae7079f394bef3d0541c36bca185098db6657be6be16e2b899",
+          "format": "tar.gz",
+          "strip": 1,
+          "bin_dir": "bin"
+        },
+        "macos-x64": {
+          "url": "https://github.com/pipsyrs/cheesenv/releases/download/redis-8.10.5/redis-8.10.5-macos-x64.tar.gz",
+          "sha256": "5093d9c580069ef450b3ecc498b1212fe0c23473111efe6fa0e710f4a4ef037c",
+          "format": "tar.gz",
+          "strip": 1,
+          "bin_dir": "bin"
+        },
+        "macos-arm64": {
+          "url": "https://github.com/pipsyrs/cheesenv/releases/download/redis-8.10.5/redis-8.10.5-macos-arm64.tar.gz",
+          "sha256": "9ce850cc731d0312a2f322b6378711c3d0e147378e41c4502106ca691a80760a",
+          "format": "tar.gz",
+          "strip": 1,
+          "bin_dir": "bin"
         }
       }
     }
